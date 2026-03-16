@@ -1,0 +1,25 @@
+name: Governance proposal
+description: Propose a governance, constitutional, or legal process change
+title: "governance: "
+labels: [governance]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why is this change needed?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the exact rule/process change.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact and trade-offs
+    validations:
+      required: true
