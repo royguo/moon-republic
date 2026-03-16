@@ -1,0 +1,13 @@
+# OS/editor
+.DS_Store
+.vscode/
+
+# Runtime/logs
+*.log
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
